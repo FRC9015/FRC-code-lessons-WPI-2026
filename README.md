@@ -4,15 +4,15 @@ This repository is used for **FRC Java programming lessons** built on **WPILib 2
 
 ## Repository Structure
 
-- **`main` branch** — The base robot project template. It provides the starting foundation 
-(a WPILib 2026 Java swerve drivetrain project configured with AdvantageKit, CTRE Phoenix 6, 
+- **`main` branch** — The base robot project template. It provides the starting foundation
+(a WPILib 2026 Java swerve drivetrain project configured with AdvantageKit, CTRE Phoenix 6,
 PathPlannerLib, and Studica).
-- **Lesson branches** — Each lesson has its own branch containing the starter template and 
+- **Lesson branches** — Each lesson has its own branch containing the starter template and
 setup specific to that lesson.
 
 ## Prerequisites
 
-- [WPILib 2026](https://github.com/wpilibsuite/allwpilib/releases/tag/v2026.2.1) 
+- [WPILib 2026](https://github.com/wpilibsuite/allwpilib/releases/tag/v2026.2.1)
   (includes VS Code, the required JDK, AdvantageScope, Elastic, etc).
 - [Git bash](https://git-scm.com/)
 

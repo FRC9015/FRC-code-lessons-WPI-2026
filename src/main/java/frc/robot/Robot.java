@@ -19,7 +19,7 @@ import org.littletonrobotics.junction.wpilog.WPILOGWriter;
 /**
  * Main robot lifecycle class extending AdvantageKit's {@link LoggedRobot}.
  *
- * Starter template for Module 2 (Variables, Constants &amp; Live Dashboard Tuning). 
+ * <p>Starter template for Module 2 (Variables, Constants &amp; Live Dashboard Tuning).
  */
 public class Robot extends LoggedRobot {
   // Controller (same type as RobotContainer)
