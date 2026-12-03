@@ -17,10 +17,13 @@ import org.littletonrobotics.junction.wpilog.WPILOGReader;
 import org.littletonrobotics.junction.wpilog.WPILOGWriter;
 
 /**
- * The VM is configured to automatically run this class, and to call the functions corresponding to
- * each mode, as described in the TimedRobot documentation. If you change the name of this class or
- * the package after creating this project, you must also update the build.gradle file in the
- * project.
+ * Main robot lifecycle class extending AdvantageKit's {@link LoggedRobot}.
+ *
+ * <p>On startup, this class configures AdvantageKit logging (metadata, NetworkTables/WPILOG
+ * receivers, or log replay depending on {@link Constants#currentMode}) and initializes {@link
+ * RobotContainer}. During execution, it runs the WPILib {@link CommandScheduler} every loop and
+ * handles mode transitions (scheduling the autonomous command, canceling it on teleop start, and
+ * canceling all commands on test start).
  */
 public class Robot extends LoggedRobot {
   private Command autonomousCommand;
